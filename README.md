@@ -16,7 +16,7 @@ One sheet per truck, each holding a 25-column trip register built as an Excel Ta
 
 `02-Payroll-Register-and-Dashboard.xlsx`
 
-A salary register built as a structured table, with XLOOKUP pulling each person's base salary from the employee list and an IF guard on the remaining balance. The dashboard sums the table columns into borderless KPI cards, breaks the total down per employee with SUMIFS, and shows each share of the total and repayment percentage, alongside a component breakdown of basic salary, extra, advances, custody, deductions and payments. The salary lookup uses INDEX and MATCH, so it works in every Excel version.
+A salary register built as a structured table, with an INDEX and MATCH lookup pulling each person's base salary from the employee list and an IF guard on the remaining balance. The dashboard sums the table columns into borderless KPI cards, breaks the total down per employee with SUMIFS, and shows each share of the total and repayment percentage, alongside a component breakdown of basic salary, extra, advances, custody, deductions and payments.
 
 ## 03 Revenue and Expense Tracker
 
